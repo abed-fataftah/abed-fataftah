@@ -30,7 +30,7 @@ Arabic, right-to-left e-commerce store for a lighting retailer in Hebron. [skf-l
 Business website built with Astro, TypeScript, Tailwind CSS 4 and GSAP animations, with generated OG images (Satori, Sharp) and custom CI checks for bundle size, SEO and accessibility. Hosted on Cloudflare Pages.
 
 ### 🎭 [Showpro Production](https://github.com/abed-fataftah/showpro-production) · *paid freelance*
-Website for a live-show company in Macau (Next.js, React, TypeScript, Zod). The client used it in his submission to work with MGM and was accepted.
+Website for a live-show company in Macau (Next.js, React, TypeScript, Zod). [Live site](https://showpro-production.pages.dev/) · The client used it in his submission to work with MGM and was accepted.
 
 ### 🤖 [n8n AI workflows](https://github.com/abed-fataftah?tab=repositories&q=n8n)
 Nine AI agent workflows: a sales agent (webhooks + Google Sheets), a voice assistant (OpenAI + ElevenLabs), Slack, Telegram and Gmail assistants, and a stock portfolio agent. Each one ships with an importable `workflow.json` and a README.
